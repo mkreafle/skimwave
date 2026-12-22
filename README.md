@@ -8,4 +8,6 @@ Multimode radio decoder/encoder. This is the UI shell only: no audio, radio or D
     cmake --build build
     ./build/skimwave.exe
 
+First-time setup: see [BUILDING.md](BUILDING.md).
+
 License: GPL-3.0
